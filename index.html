@@ -1,23 +1,54 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Community Issue Reporting</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Project Dashboard</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<h1>Community Issue Reporting System</h1>
+    <!-- Navigation Bar -->
+    <div class="navbar">
+        <h1>My Mini Project</h1>
+        <div>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+        </div>
+    </div>
 
-<div class="form">
-  <input id="name" placeholder="Your Name">
-  <input id="issue" placeholder="Issue Description">
-  <input id="location" placeholder="Location">
-  <button onclick="submitIssue()">Report Issue</button>
-</div>
+    <!-- Dashboard Cards -->
+    <div class="dashboard">
+        <div class="card">
+            <h2>Profile</h2>
+            <p>View and update your personal details.</p>
+            <a class="btn" href="#">Open</a>
+        </div>
 
-<h2>Reported Issues</h2>
-<ul id="issueList"></ul>
+        <div class="card">
+            <h2>Features</h2>
+            <p>Explore the main features of the project.</p>
+            <a class="btn" href="#">Open</a>
+        </div>
 
-<script src="script.js"></script>
+        <div class="card">
+            <h2>Gallery</h2>
+            <p>Check uploaded images or items.</p>
+            <a class="btn" href="#">Open</a>
+        </div>
+
+        <div class="card">
+            <h2>Settings</h2>
+            <p>Manage your preferences and options.</p>
+            <a class="btn" href="#">Open</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        © 2025 Mini Project Dashboard | All Rights Reserved
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
